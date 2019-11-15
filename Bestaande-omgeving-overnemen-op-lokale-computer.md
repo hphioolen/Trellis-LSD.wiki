@@ -1,0 +1,25 @@
+Het installeren van een bestaande zou nu zo makkelijk moeten zijn als:
+
+**Kopieren van de Git Repo naar je lokale folders:**
+Kies voor downloaden in desktop in GitHub.com;
+Kies de juiste folder (websites bijvoorbeeld);
+De mapnaam van het project wordt meegekopieerd, je hoeft dus geen nieuwe map aan te maken;
+
+
+Terminal openen in de trellis folder (van de site);
+$ vagrant up
+Dit kan even een paar minuten duren. 
+
+Andere terminal openen in site/web/app/themes/themanaam
+$ composer install
+$ yarn
+$ yarn build
+$ yarn start
+
+En ontwikkelen maar… 
+
+Bij het installeren van Vagrant kunnen er een aantal zaken mis gaan.
+Lokaal moet je alle benodigde pakketten hebben geïnstalleerd en je moet een ssh verbinding met Github op kunnen bouwen om de bestanden van Git te kunnen downloaden. 
+
+Omdat alle plugins in de "site" map met composer zijn geïnstalleerd, hoef je geen plugins te installeren. 
+Wil je een nieuwe plugin installeren? Gebruik Composer require
