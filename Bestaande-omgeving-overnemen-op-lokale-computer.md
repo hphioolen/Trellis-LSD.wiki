@@ -11,9 +11,9 @@ Terminal openen in de trellis folder (van de site);
 `$ vagrant up`
 Dit kan even een paar minuten duren. 
 
-Andere terminal openen in site/web/app/themes/themanaam
-`$ composer install`
-`$ yarn`
+Andere terminal openen in `site/web/app/themes/themanaam`
+`$ composer install`  
+`$ yarn`  
 `$ yarn build`
 `$ yarn start`
 
