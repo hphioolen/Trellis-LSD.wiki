@@ -23,11 +23,4 @@ Je moet nu in Kinsta instellen dat je computer zonder wachtwoord met de SSH serv
  
 In het Kinsta dashboard staat onder “site/info” de connectie die je moet maken met d SSH server. Door in terminal direct dat pad (met poortnummer) in te voeren kun je controleren of je nu met SSH & certificaat kunt communiceren. Als je nu niet wordt gevraagd om een wachtwoord, heb je toegang.  
 
-Als je dat pad invult, met dezelfde key die ik heb aangemaakt voor Git, dan kan ik connectie maken met Kinsta. 
-
-Elke Site heeft zijn eigen toegang en eigen poort die staat in de info van de site. 
-
-[https://kinsta.com/blog/bedrock-trellis/](https://kinsta.com/blog/bedrock-trellis/)
-[https://roots.io/guides/deploying-to-kinsta-with-trellis/](https://roots.io/guides/deploying-to-kinsta-with-trellis/)
-
 Het openen van de live omgeving op SSH kan handig zijn om snel te controleren of alles er op staat en evt. Met WP_CLI te werken.
