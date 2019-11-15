@@ -1,10 +1,11 @@
-Het installeren van een bestaande zou nu zo makkelijk moeten zijn als:
+Hierbij de uitleg over het overnemen van een bestaansproject op een nieuwe computer.
 
+## Git repo kopieren
 **Kopieren van de Git Repo naar je lokale folders:**. Kies voor downloaden in desktop in GitHub.com;
 Kies de juiste folder (websites bijvoorbeeld);
 De mapnaam van het project wordt meegekopieerd, je hoeft dus geen nieuwe map aan te maken;
 
-
+## Vagrant
 Terminal openen in de trellis folder (van de site) en geef het commando:  
 `$ vagrant up`  
 Dit kan even een paar minuten duren.
