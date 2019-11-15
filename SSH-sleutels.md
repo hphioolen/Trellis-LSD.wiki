@@ -1,7 +1,7 @@
 Github
 Een belangrijk onderdeel van het deployment proces is het bijhouden van verschillende versies van de site en die, in geval van nood, te kunnen herstellen. Daarbij kan dan gebruik gemaakt worden van verschillende “branches”. Het begint daarom met het kunnen communiceren met Github. Daarom moeten we eerst een “SSH sleutel” aanmaken, die stelt ons in staat om te kunnen communiceren met het Git platform. 
 
-## Github instellen:
+## 1. Github instellen:
 1.	SSH sleutel in je Mac en Git (5 min)
 Installatie van een SSH sleutel in je Git account, anders kun je niet altijd kopiëren en schrijven naar Git:
 
