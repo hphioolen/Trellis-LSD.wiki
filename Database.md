@@ -8,9 +8,9 @@ Zolang je lokaal aan het ontwikkelen bent, is het makkelijk om bestanden en afbe
 
 Zolang er echter nog ontwikkeld wordt op meerdere machines, moet je dus ook een procedure hanteren: welke database wordt er op de ontwikkelomgevingen gebruikt. De LeadDeveloper is degene met de "master" op zijn lokale machine, de andere developers gebruiken de pull van de staging en mogen zelf niet pushen naar de staging. 
 
-Hoofd ontwikkelomgeving:   
+**Hoofd ontwikkelomgeving: **  
 Computer van HP -> push naar staging om die gelijk te houden met lokale installatie.  
-Alternatieve ontwikkelomgeving:  
+**Alternatieve ontwikkelomgeving: **  
 Pull van staging af naar Laptop van HP om elders te kunnen ontwikkelen…
 
 Oplossen / procedure voor maken:
