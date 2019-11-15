@@ -33,6 +33,6 @@ Er wordt wel 1 of 2 keer interactie gevraagd (hostfile moet worden aangepast).
 
 Lokaal draait het nu.
 
-Moet je iets veranderen in de vault of wordpress_sites (bijvoorbeeld als er iets mis is gegaan in de instellingen)? Gebruik dan 
-vagrant reload --provision
+Moet je iets veranderen in de vault of wordpress_sites (bijvoorbeeld als er iets mis is gegaan in de instellingen)? Gebruik dan  
+`vagrant reload --provision`
 
