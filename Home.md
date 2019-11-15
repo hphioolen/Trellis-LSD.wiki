@@ -8,7 +8,7 @@ Het commando dat we op de (staging)kinsta server gebruiken is:
 Live voorbeeld:  
 `ansible-playbook deploy.yml -e env=production -e site=odnzkg.nl --limit=kinsta_production`
 
-Aanvullende informatie kan worden gevonden op de pagina's van trellis en Kinsta:
+Aanvullende informatie kan worden gevonden op de pagina's van Trellis en Kinsta:
 
 [https://kinsta.com/blog/bedrock-trellis/](https://kinsta.com/blog/bedrock-trellis/)  
 [https://roots.io/guides/deploying-to-kinsta-with-trellis/](https://roots.io/guides/deploying-to-kinsta-with-trellis/)
