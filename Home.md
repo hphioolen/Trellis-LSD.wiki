@@ -1,0 +1,1 @@
+Trellis is een compleet platform die het lokaal mogelijk maakt om te ontwikkelen en met 1 commando de site te kunnen publiceren. Hierbij worden dan alle moderne middelen ingezet om plugins te beheren en componenten te gebruiken. 
