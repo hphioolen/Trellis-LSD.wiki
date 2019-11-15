@@ -5,8 +5,8 @@ Kies de juiste folder (websites bijvoorbeeld);
 De mapnaam van het project wordt meegekopieerd, je hoeft dus geen nieuwe map aan te maken;
 
 
-Terminal openen in de trellis folder (van de site);
-`$ vagrant up`
+Terminal openen in de trellis folder (van de site) en geef het commando:  
+`$ vagrant up`  
 Dit kan even een paar minuten duren. 
 
 Andere terminal openen in `site/web/app/themes/themanaam`  
