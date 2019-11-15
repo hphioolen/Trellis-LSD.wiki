@@ -8,8 +8,8 @@ Het commando dat we op de (staging)kinsta server gebruiken is:
 Live voorbeeld:  
 `ansible-playbook deploy.yml -e env=production -e site=odnzkg.nl --limit=kinsta_production`
 
-[Bestaande omgeving overnemen](https://github.com/hphioolen/Trellis-LSD/wiki/Bestaande-omgeving-overnemen-op-lokale-computer)
-[Nieuwe omgeving: Lokaal](https://github.com/hphioolen/Trellis-LSD/wiki/Nieuwe-omgeving:-Lokaal)
+* [Bestaande omgeving overnemen](https://github.com/hphioolen/Trellis-LSD/wiki/Bestaande-omgeving-overnemen-op-lokale-computer)
+* [Nieuwe omgeving: Lokaal](https://github.com/hphioolen/Trellis-LSD/wiki/Nieuwe-omgeving:-Lokaal)
 
 Aanvullende informatie kan worden gevonden op de pagina's van Trellis en Kinsta:
 
