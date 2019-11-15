@@ -24,10 +24,10 @@ De volgende bestanden moeten worden aangepast voor Kinsta:
 * Hosts/staging
 * Hosts/production
 
-Build before  
+**Build before**  
 In de Kinsta omgeving hebben we geen Yarn draaien. Hierom is het dus zo dat we de “Dist” en “vendor” folders dus moeten maken op de lokale machine en die moeten pushen naar de live server. Gelukkig kan dat automatisch. Het bestand “build-before.yml” zorgt daarvoor. 
 Het is bijna correct ingevuld, je moet alleen de “comments” uitzetten. 
 **EN: vervang Sage voor je thema naam!**
 
-De Finalize-after  
+**De Finalize-after**  
 Regelt het gebruiken van “composer” op de server. Die wordt dan automatisch afgevuurd. Daarnaast is er ook een instelling om de kinsta caching te herladen. De onderste regel (PHP reload) moet juist weer worden verwijdert. De instellingen op de site van Kinsta, lijken niet goed te staan. 
