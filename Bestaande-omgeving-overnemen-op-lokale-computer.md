@@ -8,14 +8,14 @@ De mapnaam van het project wordt meegekopieerd, je hoeft dus geen nieuwe map aan
 
 
 Terminal openen in de trellis folder (van de site);
-$ vagrant up
+`$ vagrant up`
 Dit kan even een paar minuten duren. 
 
 Andere terminal openen in site/web/app/themes/themanaam
-$ composer install
-$ yarn
-$ yarn build
-$ yarn start
+`$ composer install`
+`$ yarn`
+`$ yarn build`
+`$ yarn start`
 
 En ontwikkelen maar… 
 
