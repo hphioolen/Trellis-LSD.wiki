@@ -1,6 +1,7 @@
 Het installeren van een bestaande zou nu zo makkelijk moeten zijn als:
 
 **Kopieren van de Git Repo naar je lokale folders:**
+
 Kies voor downloaden in desktop in GitHub.com;
 Kies de juiste folder (websites bijvoorbeeld);
 De mapnaam van het project wordt meegekopieerd, je hoeft dus geen nieuwe map aan te maken;
