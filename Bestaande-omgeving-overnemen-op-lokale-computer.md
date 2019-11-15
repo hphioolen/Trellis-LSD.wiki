@@ -7,7 +7,8 @@ De mapnaam van het project wordt meegekopieerd, je hoeft dus geen nieuwe map aan
 
 Terminal openen in de trellis folder (van de site) en geef het commando:  
 `$ vagrant up`  
-Dit kan even een paar minuten duren. 
+Dit kan even een paar minuten duren.  
+Gebruik in elk geval eerst `ssh-add -K` om de ssh toe te voegen aan je sleutelhanger. Die wordt dan doorgegeven aan Kinsta, waarmee ze toegang krijgen tot Github.
 
 Andere terminal openen in `site/web/app/themes/themanaam`  
 `$ composer install`  
@@ -18,7 +19,8 @@ Andere terminal openen in `site/web/app/themes/themanaam`
 En ontwikkelen maar… 
 
 Bij het installeren van Vagrant kunnen er een aantal zaken mis gaan.
-Lokaal moet je alle benodigde pakketten hebben geïnstalleerd en je moet een ssh verbinding met Github op kunnen bouwen om de bestanden van Git te kunnen downloaden. 
+Lokaal moet je alle benodigde pakketten hebben geïnstalleerd en je moet een ssh verbinding met Github op kunnen bouwen om de bestanden van Git te kunnen downloaden.
+
 
 Omdat alle plugins in de "site" map met composer zijn geïnstalleerd, hoef je geen plugins te installeren. 
 Wil je een nieuwe plugin installeren? Gebruik Composer require
