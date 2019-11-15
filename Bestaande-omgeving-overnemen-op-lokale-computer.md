@@ -14,6 +14,8 @@ Lokaal moet je alle benodigde pakketten hebben geïnstalleerd en je moet een ssh
  
 Gebruik in elk geval eerst `ssh-add -K` om de ssh toe te voegen aan je sleutelhanger. Die wordt dan doorgegeven aan Kinsta, waarmee ze toegang krijgen tot Github.
 
+## Roots/Sage theme development
+Ik ga er van uit dat het geïnstalleerde thema een sage thema is. We moeten die dus gaan activeren. 
 Andere terminal openen in `site/web/app/themes/themanaam`  
 `$ composer install`  
 `$ yarn`  
