@@ -4,11 +4,10 @@ De plugins en de Wordpress installaties staan in de composer.json. Als er een ^ 
 
 ##Wordpress
 In de "require" van de composer staat de Wordpress versie die op Roots staat gecopieerd. Hier staat standaard géén dakje voor en Wordpress zal dan ook normaal gesproken NIET updaten, tenzij je dat dus aanpast naar bijvoorbeeld:
-"roots/wordpress": "^5.2.3",
+`"roots/wordpress": "^5.2.3",`
 
 Om de wijzigingen door te voeren op de live (KINSTA) server, moeten de bijgewerkte composer files via Git worden gepushed. Daarna kun je de normale playbook draaien en dan is de server voorzien van de laatste updates.  
 `ansible-playbook deploy.yml -e env=staging -e site=reanimatieraad.nl --limit=kinsta_staging`
-
 
 ##Automating updates
 
