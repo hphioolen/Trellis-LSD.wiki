@@ -27,3 +27,9 @@ Die zetten we net als bij ACF in de vault.
 
 Deze key kan je vinden in je GF account.
 
+elke keer dat er een update is van GF, moet er een nieuwe AWS link ingezet worden. 
+Die kopieer je vanaf je GF account. Wat kan is gelijk met de composer update van je lokale systeem, gelijk de servers updaten. 
+
+Wat fout gaat is: lokaal je update draaien, lang wachten (zodat de AWS link is verlopen) en vervolgens de staging en live proberen te updaten. Lokaal werkt het dan, maar remote zal hij een fout melden. 
+
+
