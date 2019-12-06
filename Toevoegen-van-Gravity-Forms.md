@@ -23,7 +23,7 @@ De Gravityhelp website is alleen niet meer actief. Hiervoor heb ik dus de downlo
     }`
 
 In de package staat dat er een GF KEY moet worden meegestuurd met de link. 
-Die zetten we net als bij ACF in de .env bestand. 
+Die zetten we net als bij ACF in de vault.
 
 Deze key kan je vinden in je GF account.
 
