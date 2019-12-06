@@ -12,3 +12,7 @@ Om de wijzigingen door te voeren op de live (KINSTA) server, moeten de bijgewerk
 ## Automating updates
 
 [Dependabot](https://dependabot.com) can be used to automate updates of your Composer dependencies in Bedrock, including WordPress itself. 
+
+## Gravity Forms
+
+Let op bij Gravity Forms dat er een nieuwe Downloadlink uit je account van GF gehaald moet worden. (zie ook GF)
