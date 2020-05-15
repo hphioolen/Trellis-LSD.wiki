@@ -1,0 +1,1 @@
+Standaard wordt poort 3000 gebruikt. het kan handig zijn om verschillende projecten op andere poorten te laten draaien om conflicten te voorkomen. 
